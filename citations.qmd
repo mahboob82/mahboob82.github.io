@@ -1,6 +1,6 @@
 ---
 title: "Citations"
-bibliography: references.bib
+bibliography: citations.bib
 nocite: |
   @*
 ---
