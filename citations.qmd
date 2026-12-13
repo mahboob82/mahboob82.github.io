@@ -1,0 +1,9 @@
+---
+title: "Citations"
+bibliography: references.bib
+nocite: |
+  @*
+---
+
+::: {#refs}
+:::
