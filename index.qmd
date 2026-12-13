@@ -1,0 +1,7 @@
+---
+title: "Mahboob Alam"
+---
+
+Animal Breeding and Genetics Division, National Institute of Animal Science, Cheonan, Korea.
+
+Browse my [Publications](publications.qmd) or view my KSAST 2026 abstract (`PF26022`) on [Figshare](https://doi.org).
